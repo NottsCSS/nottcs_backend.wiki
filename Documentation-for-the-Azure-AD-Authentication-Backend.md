@@ -16,14 +16,35 @@ To use this, please add below to settings.py
     ]
 
     REST_FRAMEWORK = {
-        'DEFAULT_PERMISSION_CLASSES':[
-            'azureAD_auth.perms.IsAzureADAuthenticated',
-        ],
         'DEFAULT_AUTHENTICATION_CLASSES':[
             'azureAD_auth.auth.AzureADSocialAuthentication',
         ]
     }
 
+
+
+
+## Views to get User data
+Simply add the following:
+
+    from django.contrib import admin
+    from django.urls import path, include
+
+    urlpatterns = [
+        path('admin/', admin.site.urls),
+        path('azuread-user/', include('azureAD_auth.urls')),
+    ]
+
+There will be only a endpoints for getting user data and updating user data:
+
+    /azuread-user/me/
+
+This endpoint only accepts Get and Put request.
+
+    GET    /azuread-user/me/   Returns user information
+    PUT    /azuread-user/me/   Allows update for student_id and library_no
+
+    
 
 
 ## Usage of this authentication app
