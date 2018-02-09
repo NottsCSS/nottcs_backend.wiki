@@ -1,1 +1,0 @@
-The collection of documentation for custom azure ad authentication.
