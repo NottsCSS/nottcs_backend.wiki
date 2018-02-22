@@ -1,4 +1,4 @@
-## Django Settings
+## Django Setup Guide
 To use this, please add below to settings.py
 
     # Application definition
@@ -21,10 +21,6 @@ To use this, please add below to settings.py
         ]
     }
 
-
-
-
-## Views to get User data
 Simply add the following:
 
     from django.contrib import admin
@@ -34,6 +30,9 @@ Simply add the following:
         path('admin/', admin.site.urls),
         path('azuread-user/', include('azureAD_auth.urls')),
     ]
+
+
+## Api Guide
 
 There will be only a endpoints for getting user data and updating user data:
 
