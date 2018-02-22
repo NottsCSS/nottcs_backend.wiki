@@ -47,11 +47,13 @@ This endpoint only accepts Get and Patch requests.
 
     PATCH  /azuread-user/me/   Allows partial update for student_id and library_no
     Accepts 4 parameters :
-    student_id (strictly integer based strings)
-    library_no (strictly integer based strings)
-    year_of_study (accepts any strings)
-    course (accepts any strings)
-    Any amount of field can be updated at a time; That is, you can choose to update all fields or just update a single    field(provided you do not give an empty field for student_id and library_no) with one request.
+    * student_id (strictly integer based strings)
+    * library_no (strictly integer based strings)
+    * year_of_study (accepts any strings)
+    * course (accepts any strings)
+    Any amount of field can be updated at a time; 
+    That is, you can choose to update all fields or just update a single field
+    (provided you do not give an empty field for student_id and library_no) with one request.
 
     
 
