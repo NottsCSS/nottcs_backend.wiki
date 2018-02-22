@@ -39,10 +39,19 @@ There will be only a endpoints for getting user data and updating user data:
 
     /azuread-user/me/
 
-This endpoint only accepts Get and Put request.
+This endpoint only accepts Get and Patch requests.
 
     GET    /azuread-user/me/   Returns user information
-    PUT    /azuread-user/me/   Allows update for student_id and library_no
+    Does not accept any query parameters.
+
+
+    PATCH  /azuread-user/me/   Allows partial update for student_id and library_no
+    Accepts 4 parameters :
+    student_id (strictly integer based strings)
+    library_no (strictly integer based strings)
+    year_of_study (accepts any strings)
+    course (accepts any strings)
+    Any amount of field can be updated at a time; That is, you can choose to update all fields or just update a single    field(provided you do not give an empty field for student_id and library_no) with one request.
 
     
 
