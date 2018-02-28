@@ -44,7 +44,7 @@ This endpoint only accepts Get and Patch requests.
     Does not accept any query parameters.
 
 
-    PATCH  /azuread-user/me/   Allows partial update for student_id and library_no
+    PUT    /azuread-user/me/   Allows partial update for student_id and library_no
     Accepts 4 parameters :
     * student_id (strictly integer based strings)
     * library_no (strictly integer based strings)
