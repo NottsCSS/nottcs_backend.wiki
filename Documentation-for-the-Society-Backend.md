@@ -1,7 +1,7 @@
 ## Society app
 ***
 
-Available endpoints
+### Available endpoints
 ***
     ### Events
     GET          event/         get all the events
@@ -44,6 +44,9 @@ Available endpoints
     POST         attendence/         create a attendence
     PUT,PATCH    attendence/{:id}    Update a attendence
     DELETE       attendence/{:id}    Delete a attendence
+
+
+_Note: All of these endpoints require a authorization header with the bearer token._
 
 
 To know what values and parameters the endpoint takes, please ask the backend team or send a OPTION request to the endpoints to have a gists.
