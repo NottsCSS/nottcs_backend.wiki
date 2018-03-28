@@ -38,12 +38,12 @@
     PUT,PATCH    member/{:id}                                   Update a member
     DELETE       member/{:id}                                   Delete a member
 
-    ### Attendence(Event attendence)(Grammar mistake, note to backend, change attendence to attendance)
-    GET          attendence/                                    get all the attendences
-    GET          attendence/{:id}                               get the specific attendence
-    POST         attendence/                                    create a attendence
-    PUT,PATCH    attendence/{:id}                               Update a attendence
-    DELETE       attendence/{:id}                               Delete a attendence
+    ### Attendance(Event attendence)
+    GET          attendance/                                    get all the attendances
+    GET          attendance/{:id}                               get the specific attendance
+    POST         attendance/                                    create a attendance
+    PUT,PATCH    attendance/{:id}                               Update a attendance
+    DELETE       attendance/{:id}                               Delete a attendance
 
 
 _Note: All of these endpoints require an authorization header with the bearer token._
